@@ -1,0 +1,6 @@
+{
+  "name": "Tocino y Pingüino",
+  "description": "Juego de acción moderno con Tocino y Pingüino en un barrio interactivo: enfrenta a los taqueros, a Olga con su tope y escapa en la banqueta de Chata el perro bóxer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
